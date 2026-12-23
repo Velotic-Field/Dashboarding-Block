@@ -8,7 +8,9 @@ Users create, rename, share, transfer and delete the dashboards they own, and op
 
 # Team
 Bogdan Baranga, Senior Director Solutions Consulting
+
 Dumitru Zanfir, Principal Implementations Consultant
+
 Stefan Neagu, Principal Solution Engineer
 
 
